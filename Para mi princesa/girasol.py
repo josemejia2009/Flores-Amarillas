@@ -65,7 +65,7 @@ draw_U(7, -20)
 penup()
 goto(0, 250)   # posición en la ventana
 color("yellow")
-write("Para Yeimys 💛🌻", align="center", font=("Arial", 24, "bold"))
+write("Para Mi Amor, Yeimys 💛🌻", align="center", font=("Arial", 24, "bold"))
 
 hideturtle()
 done()
